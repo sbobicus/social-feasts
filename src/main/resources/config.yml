@@ -1,0 +1,60 @@
+# Station blocks for staging/finishing
+stations:
+  - BARREL
+  - BREWING_STAND
+  - CAULDRON
+
+# Optional blocks to target for "tasting" (not strictly required for dual wield)
+tastingBlocks:
+
+# Stage durations in seconds per recipe & stage
+stage-duration:
+  1: 60
+  2: 300
+  3: 900
+  4: 1800
+  5: 3600
+
+rot: 
+  lambda: 1.0
+  alpha: 0.0
+  beta: 0.0
+  minimum-wait: 10
+
+batch:
+  mean-loss: 10
+  standard-deviation-loss: 4
+  assay-tolerance: 3
+  quality-convexity: 1.5
+
+feast:
+  join-radius: 4.0
+  timeout-seconds: 600
+
+bite:
+  gain-scale: 0.3
+  prestige-factor: 0.1
+  base-increment: 10
+
+social:
+  grace-days: 7
+  score-half-life-days: 60
+  power-half-life-hours: 12
+  equalizer-half-life-hours: 1
+  diff-small: 50
+  diff-medium: 150
+  diff-large: 400
+
+recipes:
+  -
+    type: bread
+    baseStrength: .3
+    maxStage: 3
+  -
+    type: stew
+    baseStrength: .5
+    maxStage: 4
+  -
+    type: cheese
+    baseStrength: .9
+    maxStage: 5
